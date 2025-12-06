@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+
+  
+  <script src="https://unpkg.com/feather-icons"></script>
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@399&display=swap" rel="stylesheet">
+
+ 
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+
+  
+  <link rel="stylesheet" href="css/style.css" />
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+
+<body>
+
+  
+  <nav class="navbar">
+    <div class="nav-logo">
+      <a href="#home">Azzio Miftah</a>
+    </div>
+
+
+
+    <div class="nav-item">
+      <a href="#home" class="navbar__link">Home</a>
+      <a href="#about" class="navbar__link">About</a>
+      <a href="#skills" class="navbar__link">My Skills</a>
+      <a href="#project" class="navbar__link">My Project</a>
+    </div>
+  </nav>
+
+
+  <section class="hero" id="home">
+    <h1>Hello, I'm <span>Azzio</span></h1>
+    <h2>I'm Developer</h2>
+    <p>THIS IS MY PORTOFOLIO</p>
+
+  
+    <div class="social-icons">
+      <a href="https://instagram.com/vnderel" target="_blank">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+      <a href="https://wa.me/6285171118322" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+      <a href="https://t.me/vnderel" target="_blank">
+        <i class="fa-brands fa-telegram"></i>
+      </a>
+    </div>
+
+    <a href="#" class="btn">Get Started</a>
+  </section>
+
+ 
+  <section class="about" id="about">
+    <div class="about-box">
+      <div class="about-text">
+        <h2>About Me</h2>
+        <p>
+          Hello! I'm <strong>Azzio</strong>, a passionate Web Developer who loves turning
+          creative ideas into interactive and responsive websites. I specialize in
+          <strong>HTML, CSS, and JavaScript</strong>, and I enjoy learning new
+          frameworks to improve user experiences.
+        </p>
+        <a href="aset/CV DDG.png" download>Download CV</a>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section id="skills" class="skill-section">
+    <h3>My Skills</h3>
+
+    <div class="skill-triangle">
+      <div class="skill-row">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/illustrator/illustrator-plain.svg">
+      </div>
+
+      <div class="skill-row">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg">
+      </div>
+
+      <div class="skill-row">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/filezilla/filezilla-plain.svg">
+      </div>
+
+      <div class="skill-row">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg">
+      </div>
+
+      <div class="skill-row">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-plain.svg">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/premierepro/premierepro-original.svg">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg">
+      </div>
+    </div>
+  </section>
+
+ 
+  <section id="portfolio" class="portfolio-section"></section>
+
+ 
+  <section id="project" class="projects-section">
+    <h2 class="projects-title">My Projects</h2>
+
+    <div class="projects-container">
+
+      <div class="project-card">
+        <img src="aset/POSTER DDG AZZIO X RPL 5.jpg" alt="Project 1">
+        <h3>Portfolio Website</h3>
+        <p>Website pribadi yang menampilkan skill, pengalaman, dan project saya.</p>
+        <a href="#" class="project-btn">View Project</a>
+      </div>
+
+      <div class="project-card">
+        <img src="aset/Nagi seishiro.jpeg" alt="Project 2">
+        <h3>Landing Page</h3>
+        <p>Landing page modern dengan desain clean dan responsif.</p>
+        <a href="#" class="project-btn">View Project</a>
+      </div>
+
+      <div class="project-card">
+        <img src="aset/download.png" alt="Project 3">
+        <h3>Simple Web App</h3>
+        <p>Aplikasi web sederhana menggunakan HTML, CSS, dan JavaScript.</p>
+        <a href="#" class="project-btn">View Project</a>
+      </div>
+
+    </div>
+  </section>
+
+  <script>
+    feather.replace();
+  </script>
+
+</body>
+</html>
+
+
+<section id="contact">
+  <div class="contact-container">
+    <h2>Contact Me</h2>
+    <p>Feel free to send me a message!</p>
+
+    <form class="contact-form">
+      <div class="input-group">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" placeholder="Enter your name">
+      </div>
+
+      <div class="input-group">
+        <label for="email">Your Email</label>
+        <input type="email" id="email" placeholder="Enter your email">
+      </div>
+
+      <div class="input-group">
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" placeholder="Write your message..."></textarea>
+      </div>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
